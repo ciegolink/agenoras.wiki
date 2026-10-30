@@ -9,6 +9,7 @@
 - [Calendar](Calendar)
 - [Tasks](Tasks)
 - [Contacts](Contacts)
+- [Feeds](Feeds)
 - [Settings](Settings)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 - [Your data and privacy](Data-and-Privacy)

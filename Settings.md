@@ -10,7 +10,7 @@ Create, rename and delete email templates. A template saved from the compose win
 
 ## Accounts
 
-Add, edit and remove email, CalDAV and CardDAV accounts (see [section 2](Getting-Started)).
+Add, edit and remove email, CalDAV and CardDAV accounts and RSS feeds (see [section 2](Getting-Started) and [Feeds](Feeds)).
 
 ## Categories
 

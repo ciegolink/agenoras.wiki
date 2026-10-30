@@ -37,15 +37,17 @@ Right-click an email (or a selection) to:
 
 **Delete** (or the **Del** key) moves emails to the trash. In the **Trash** folder, deleting removes them permanently after you confirm.
 
-## Search and filters
+Deleted something by mistake? **Ctrl+Z** moves the emails back to the folder they came from. This also undoes moving, archiving and **Move to spam**, step by step for up to 20 steps, until you quit the app. Permanently deleted emails can't be restored.
 
-Type into the search field at the top of the list and press **Enter**. Agenoras searches sender, subject and the full message text on the server. Choose **This folder** or **Everywhere** to set the scope. Press **Esc** to end the search.
+## Filters and quick filter
 
-The filter buttons above the list show only:
+The bar above the list filters the current folder:
 
-- **Unread** emails
-- emails with an **Attachment**
-- **Important** (starred) emails
+- **All** or only **Unread** emails
+- the paper clip: emails with an attachment; the star: **Important** (starred) emails
+- **Filter …** narrows the list instantly by sender, recipient and subject. It only looks at the emails already loaded in this folder and doesn't search the message text. If nothing matches, click **Search everywhere for "…"** to run the full [search](Main-Window#search); when there are matches, the link below the list does the same. **Esc** clears the field.
+
+Contacts, tasks and feeds have the same filter bar. To search all folders, accounts, appointments, contacts, tasks and feeds, use the [search in the title bar](Main-Window#search).
 
 ## Categories
 

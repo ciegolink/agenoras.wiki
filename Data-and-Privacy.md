@@ -10,6 +10,7 @@ Your data is stored here:
 
 - **Passwords** are encrypted with your system's keychain.
 - `settings.json` contains signatures, templates, rules and preferences. Back it up if you want to keep them.
-- `cache.db` is a local copy of your mail for fast start and offline reading. You can delete it at any time; it is rebuilt from the server.
+- `rss.json` holds your feeds (addresses and encrypted passwords for protected feeds).
+- `cache.db` is a local copy of your mail and feed articles for fast start and offline reading. You can delete it at any time; it is rebuilt from the server.
 
-HTML emails are shown in a protected area where scripts can't run. External content is only loaded when you allow it.
+HTML emails are shown in a protected area where scripts can't run. External content is only loaded when you allow it. Feed articles are shown in the same protected area; their images are loaded automatically.

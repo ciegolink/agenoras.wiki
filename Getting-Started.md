@@ -1,4 +1,4 @@
-On first start, open **Settings → Accounts**. Agenoras has three kinds of accounts. Add only the ones you need.
+On first start, open **Settings → Accounts**. Agenoras has four kinds of accounts. Add only the ones you need.
 
 ## Email account (IMAP/SMTP)
 
@@ -18,6 +18,10 @@ Click **+ CalDAV account**, enter a name, the **Server URL**, your username and 
 ## Contacts account (CardDAV)
 
 Click **+ CardDAV account** and fill in the same fields as for CalDAV.
+
+## RSS feed
+
+Click **+ RSS feed** and enter the address of a feed or simply of a website. See [Feeds](Feeds).
 
 ## Server addresses for common providers
 

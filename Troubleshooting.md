@@ -10,6 +10,12 @@ This can happen after a system change or a new keyring. Enter the password again
 **"The event/contact was changed elsewhere in the meantime"**
 Someone or another device changed it at the same time. Refresh and make your change again.
 
+**One email account keeps losing its connection**
+Open **Settings → Accounts → Edit** and check the IMAP and SMTP server. Use the mail server your provider gives for mail programs, not your website's domain: the domain often points to the web server, not the mail server. Some providers also limit how many connections a mailbox may open at the same time. The warning sign in the title bar shows the exact error.
+
+**"No RSS or Atom feed found at this address"**
+The page doesn't link to a feed. Look for an RSS icon or a link like `/feed` or `/rss` on the website and enter that address.
+
 **An email shows no images**
 External images are blocked on purpose. Click **Load images**.
 
@@ -17,7 +23,7 @@ External images are blocked on purpose. Click **Load images**.
 Start it with `AGENORAS_WAYLAND=1` to use native Wayland. `AGENORAS_GPU=1` turns on hardware acceleration, which is off by default on Linux.
 
 **Mail list looks wrong or outdated**
-Quit Agenoras, delete `cache.db` in your data folder (see [section 12](Data-and-Privacy)) and start again.
+Quit Agenoras, delete `cache.db` in your data folder (see [section 13](Data-and-Privacy)) and start again.
 
 **Still stuck?**
 Check the [Wiki](https://github.com/ciegolink/agenoras/wiki) or [report a bug](https://github.com/ciegolink/agenoras/issues). Please include your Agenoras version (gear menu → **About Agenoras**) and your operating system.
