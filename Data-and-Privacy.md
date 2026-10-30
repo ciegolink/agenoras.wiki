@@ -10,6 +10,7 @@ Your data is stored here:
 
 - **Passwords** are encrypted with your system's keychain.
 - `settings.json` contains signatures, templates, rules and preferences. Back it up if you want to keep them.
+- `lists.json` holds your distribution lists. They exist only on this computer – back the file up.
 - `rss.json` holds your feeds (addresses and encrypted passwords for protected feeds).
 - `cache.db` is a local copy of your mail and feed articles for fast start and offline reading. You can delete it at any time; it is rebuilt from the server.
 

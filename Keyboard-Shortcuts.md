@@ -9,6 +9,8 @@ On macOS, use **Cmd** instead of **Ctrl**.
 | Mail | **Ctrl+A** | Select all emails in the list |
 | Mail | **Ctrl+click** / **Shift+click** | Select single emails / a range |
 | Mail | **Esc** | Clear selection, close menus |
+| Contacts | **Ctrl+click** / **Shift+click** / **Ctrl+A** | Select single contacts / a range / all |
+| Contacts | **Esc** | Clear the selection |
 | Mail | Double-click | Open email in its own window |
 | Search | **Enter** | Search right away |
 | Search | **Esc** / **×** | Close the search and go back |
