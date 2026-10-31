@@ -16,6 +16,15 @@ Open **Settings → Accounts → Edit** and check the IMAP and SMTP server. Use 
 **"No RSS or Atom feed found at this address"**
 The page doesn't link to a feed. Look for an RSS icon or a link like `/feed` or `/rss` on the website and enter that address.
 
+**"Access expired or revoked. Please sign in again"**
+The sign-in with Microsoft is no longer valid, for example after a password change. Open **Settings → Accounts → Edit** and click **Sign in again**.
+
+**Microsoft 365: sign-in works, but sending fails ("SmtpClientAuthentication is disabled")**
+Your Microsoft 365 administrator has to enable **Authenticated SMTP** for your mailbox.
+
+**There is no "Sign in with Google" button**
+It is not enabled in the official downloads. Use an app password for Gmail.
+
 **An email shows no images**
 External images are blocked on purpose. Click **Load images**.
 
