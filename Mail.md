@@ -2,13 +2,38 @@
 
 The sidebar shows **All inboxes** (a unified inbox for all accounts) and below it a folder tree for each account, with unread counts. Click the arrow next to a folder to expand or collapse it; Agenoras remembers your choice.
 
-New mail arrives live without refreshing. To check manually, press **F5** or **Ctrl+R**.
+New mail arrives live without refreshing. To check manually, press **F5** or **Ctrl+R**. A folder first shows its newest 50 emails; scroll to the end of the list and the next older ones load (from the offline copy at once, if the account has one, otherwise from the server). They stay in the list until you open another folder.
+
+Right-click a folder for:
+
+- **Mark all as read** – every folder
+- **Empty trash** – the trash folder, after you confirm; this deletes the mails permanently
+- **Move all to trash** – the spam folder, after you confirm
 
 ## Reading mail
 
 Click an email to show it in the reading pane. **Double-click** opens it in its own window.
 
-Buttons in the email header: **Reply**, **Reply all**, **Forward**, **Archive**, **Delete**.
+An opened email counts as read after 3 seconds, so quickly clicking through the list doesn't mark everything as read. You can change this to **Immediately**, another delay or **Only by hand** under **Settings → Writing & reading → Mark as read**.
+
+In the list, an arrow next to the date shows emails you have **replied to** (↩) or **forwarded** (→). Agenoras sets this mark on the server after sending, so other mail programs see it too, and it shows marks set by them. Open such an email and a small grey line above it says when and to whom you replied ("You replied on … – to …"). **View reply** (or **View forward**) opens your reply in its own window. Agenoras finds replies in your sent emails, including ones written in another program, once it has loaded the Sent folder; until then the line shows without the link.
+
+Buttons in the email header: **Reply**, **Reply all**, **Forward**, a reaction button (😊), **Archive**, **Delete**.
+
+## Right-click inside an email
+
+Right-click anywhere in the text of an email for:
+
+- **Reply** and **Reply all**
+- **Reply only to** a single person in the conversation (sender, To or Cc)
+- A row of **reactions** (👍 ❤️ 😂 😮 😢 🙏 🎉)
+- With selected text: **Copy**, and **Translate → *language*** if the offline AI is on (see [Writing emails](Writing-Emails))
+
+The translation opens in a small panel next to the text, with a **Copy** button. The target language is set under **Settings → AI → Default translation**.
+
+## Reactions
+
+Hover over the 😊 button (or right-click in the email) and pick an emoji. Agenoras sends it right away as a short reply mail to the sender, with the original message quoted below, so it works with every mail program.
 
 Click on a sender or recipient name for more options: write an email, copy the address or name, or **Add as contact**.
 
@@ -19,7 +44,7 @@ Click on a sender or recipient name for more options: write an email, copy the a
 - **Ctrl+A**: select all emails in the list
 - **Esc**: clear the selection
 
-You can then drag the selected emails onto a folder or category, or use the right-click menu.
+Selected emails are highlighted, unread ones too. You can then drag them onto a folder or category, or use the right-click menu.
 
 ## Right-click menu
 
@@ -32,6 +57,18 @@ Right-click an email (or a selection) to:
 - Archive, move or delete
 - Open in a new window
 - **Create rule …** from this email (see [Rules](Rules))
+- **Pin** the email to the [pin sidebar](Main-Window#pin-sidebar) (subject and sender)
+- **Create event from it** or **Create task from it**: opens a new event or task with the subject as title and the sender, date and text of the email as description. Nothing is saved until you click Save.
+
+## Conversations
+
+Click the conversation button in the list header (next to the filters) to group replies for the open account. The button is shown when a single account or folder is open and is switched on or off per account.
+
+- A conversation shows as one row with its newest email and a counter. Click the counter to expand or collapse the older emails; an open conversation is lightly highlighted.
+- The row is bold when its newest email is unread; unread older emails colour the counter instead.
+- Dragging a collapsed conversation onto a folder moves all its emails.
+
+Emails belong together when one answers another. Conversations are grouped per folder, so your own replies (in **Sent**) are not shown in the inbox. During a search and in **Important** and categories the list is not grouped.
 
 ## Deleting
 
@@ -55,7 +92,7 @@ Categories are colored labels for your emails, such as "Customer" or "Invoice".
 
 - Create and edit them under **Settings → Categories**.
 - Assign one by right-clicking an email or dragging emails onto the category in the sidebar.
-- A category appears in the sidebar under **All inboxes** as soon as it contains emails. Click it to see all emails in that category.
+- A category appears in the sidebar under **All inboxes** as soon as it contains emails. Click it to see all emails in that category, from every folder. Recent emails show at once; older ones that Agenoras has not stored locally are looked up on the server.
 
 ## Attachments
 
@@ -67,4 +104,4 @@ Images from the internet are blocked by default, because they can tell the sende
 
 ## External senders
 
-If you turn on **Mark external senders** (Settings → Appearance), emails from outside your own domains get an **External** tag in the list and a warning in the email. You can add more internal domains there.
+If you turn on **Mark external senders** (Settings → Writing & reading), emails from outside your own domains get an **External** tag in the list and a warning in the email. You can add more internal domains there.

@@ -1,4 +1,6 @@
-Click **New email** in the toolbar. The compose window opens.
+Click **New email** in the sidebar. The compose window opens: by default as a separate window, or as a fixed popup over the main window (Settings → Writing & reading → **Compose**). The popup can't be moved; it stays in the middle of the main window, which is darkened behind it.
+
+The toolbar shows icons only; hover over an icon to see what it does.
 
 ## Recipients
 
@@ -26,6 +28,17 @@ Set the priority to **High**, **Normal** or **Low**. Recipients see high-priorit
 
 Click the template button to insert a saved template, or **Save as template** to save the current email for later. Templates are managed under **Settings → Templates**.
 
+## Writing with the offline AI
+
+If the offline AI is switched on (**Settings → AI**), the compose window has these extra buttons:
+
+- **Generate text** (✦): describe in a few words what the email should say, e.g. "accept, Tuesday 10 am works, ask about parking", and press **Generate text** or **Ctrl+Enter**. The AI writes a draft that you can **Insert into mail** or **Regenerate**. When replying, it knows the email you are answering and writes in its language, even if your description is in another language. If a signature is in the email, the AI leaves out the closing and your name.
+- **Suggest a subject** (✦ next to the subject): three suggestions based on your text.
+- **Proofread**: checks spelling, grammar and punctuation of your own text above the signature (not the signature or the quoted email); with a selection only the selection. The small model goes sentence by sentence, which keeps it accurate; Ministral 3 8B reads whole paragraphs. A panel above the text shows the progress, then every correction with the old words struck through and the new ones highlighted. After the AI, the spell checker looks at the words that are still unknown; its suggestions are listed as **Dictionary** and are unticked at first, because names and jargon are often unknown to it. Tick or untick what you want and click **Apply** – only then the text changes. **Ctrl+Z** undoes it.
+- **Translate**: select text and click the translate button. It is replaced by its translation into your default language (Settings → AI). **Ctrl+Z** undoes it.
+
+Generating takes about 5–20 seconds. The AI is small and can make mistakes – always read the text before sending.
+
 ## Sending to many people individually: placeholders
 
 You can write one email and send a personal copy to each recipient:
@@ -49,6 +62,10 @@ The German placeholders (`{{Vorname}}` etc.) work as well.
 
 ## Sending and undo
 
-Click **Send →** or press **Ctrl+Enter**. If an undo delay is set (Settings → Senders & signatures → **Sending**, 0–5 seconds), you can click **Undo** (or press Esc / Ctrl+Z) during that time to stop the email and keep editing.
+Click **Send →** or press **Ctrl+Shift+S**. If an undo delay is set (Settings → Writing & reading → **Sending**, 0–5 seconds), you can click **Undo** (or press Esc / Ctrl+Z) during that time to stop the email and keep editing.
+
+After that the compose window closes right away and the email goes to the **Outbox**, which appears in the sidebar below *All inboxes* while something is in it. It is sent from there in the background, for all accounts; with "individually to each" you see how many are out already. Once the server has the email, it leaves the outbox and you hear the sent sound.
+
+If sending fails (e.g. no connection, server refuses), the email stays in the outbox with the reason, also after a restart. When the internet connection comes back, Agenoras sends failed emails once more by itself. You can also **Send again**, **Edit** it (it opens in a compose window again, with text, recipients and attachments) or **Discard** it. If you quit Agenoras while an email is still being sent, it asks first; the email stays in the outbox either way.
 
 If you close the compose window without sending, Agenoras asks whether you want to discard the draft.

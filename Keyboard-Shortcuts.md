@@ -15,8 +15,13 @@ On macOS, use **Cmd** instead of **Ctrl**.
 | Search | **Enter** | Search right away |
 | Search | **Esc** / **×** | Close the search and go back |
 | Filter fields | **Esc** | Clear the filter |
-| Compose | **Ctrl+Enter** | Send |
+| Compose | **Ctrl+Shift+S** | Send |
 | Compose | **Ctrl+B / I / U** | Bold / italic / underline |
 | Compose | **Ctrl+K** | Insert link |
 | Compose | **Esc** / **Ctrl+Z** | Undo sending (during the delay) |
+| Compose (Generate text) | **Ctrl+Enter** | Generate the text |
+| Compose | **Ctrl+Z** | Undo proofreading or translation |
+| Mail | Right-click in an email | Reply, reply to one person, reactions, copy, translate |
+| Mail | Right-click on a folder | Mark all as read, empty trash, move spam to trash |
+| Translation panel | **Esc** | Close |
 | Mail window | **Esc** | Close window |
