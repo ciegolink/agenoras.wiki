@@ -18,6 +18,8 @@ On macOS, use **Cmd** instead of **Ctrl**.
 | Compose | **Ctrl+Shift+S** | Send |
 | Compose | **Ctrl+B / I / U** | Bold / italic / underline |
 | Compose | **Ctrl+K** | Insert link |
+| Compose | **Ctrl+\\** | Clear formatting of the selected text |
+| Compose | **Tab** / **Shift+Tab** | In a list: indent / outdent the item |
 | Compose | **Esc** / **Ctrl+Z** | Undo sending (during the delay) |
 | Compose (Generate text) | **Ctrl+Enter** | Generate the text |
 | Compose | **Ctrl+Z** | Undo proofreading or translation |
