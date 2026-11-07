@@ -18,7 +18,9 @@ An opened email counts as read after 3 seconds, so quickly clicking through the 
 
 In the list, an arrow next to the date shows emails you have **replied to** (↩) or **forwarded** (→). Agenoras sets this mark on the server after sending, so other mail programs see it too, and it shows marks set by them. Open such an email and a small grey line above it says when and to whom you replied ("You replied on … – to …"). **View reply** (or **View forward**) opens your reply in its own window. Agenoras finds replies in your sent emails, including ones written in another program, once it has loaded the Sent folder; until then the line shows without the link.
 
-Buttons in the email header: **Reply**, **Reply all**, **Forward**, a reaction button (😊), **Archive**, **Delete**.
+**Links**: hover over a link in an email or feed article and its real address appears at the bottom left, with the domain in bold, so you can check where it leads before clicking. If the visible text names a different domain than the link actually goes to (for example "www.bank.ch" that leads to bank-login.example), a red warning says so: a typical sign of phishing. Right-click an email address in the text (a link or just written out) for **Write to …** and **Copy address**, which opens a new email from the account the email came to; right-click a web link for **Copy link**.
+
+Buttons in the email header: **Reply**, **Reply all**, **Forward**, a reaction button (😊), **Archive**, **Delete**. Newsletters get an **Unsubscribe** button in the bar above the email, next to **Load images** (or in a bar of its own): it opens the newsletter's unsubscribe page (in your browser or the browser column, as set under **Open links**), or prepares the unsubscribe email if the newsletter only offers that. Agenoras takes the address from the newsletter's standard unsubscribe header, otherwise from a link in the text such as "unsubscribe" or "abmelden".
 
 ## Right-click inside an email
 
