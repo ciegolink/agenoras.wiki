@@ -6,9 +6,13 @@ The toolbar shows icons only; hover over an icon to see what it does.
 
 Type a name or address into **To**, **Cc** or **Bcc**. Agenoras suggests addresses from your contacts and people you have emailed before. Use the arrow keys and **Enter** or **Tab** to pick one. Separate several recipients with **Enter**, a comma or a semicolon. **Backspace** in an empty field removes the last recipient. Type the name of a [distribution list](Contacts#distribution-lists) to add all its recipients at once.
 
+If an address should not be used any more, for example because someone has changed companies, hover over the suggestion and click **Don't use**, or select it with the arrow keys and press **Shift+Delete**. The address is then no longer suggested and is not accepted as a recipient, even when you type it or use **Reply all**. Emails from that address still arrive. You find the list under **Settings → Writing & reading → Addresses not to use**, where you can remove an address again.
+
+Right-click a recipient for **Add as contact** (only for addresses not yet in your address book; the main window opens a new contact with name and address filled in), **Copy email address** and **Edit**, which puts the recipient back into the field so you can fix a typo. Double-clicking a recipient also edits it.
+
 ## Sender
 
-Choose the sender address under **From**. When you reply, Agenoras automatically picks the address the email was sent to. Aliases are set up under **Settings → Senders & signatures**.
+Choose the sender address under **From**. When you reply, Agenoras automatically picks the address the email was sent to – also a [dynamic alias](Settings#senders--signatures) that matches a pattern you set. Aliases are set up under **Settings → Senders & signatures**.
 
 ## Text and formatting
 
@@ -19,6 +23,8 @@ The editor works like a word processor: paragraph styles, **bold** (Ctrl+B), *it
 ## Attachments
 
 Click **Attach file** or simply drag files into the window. All attachments together can be up to 25 MB.
+
+Click an attachment to see it in the preview panel on the right (PDFs, images and text; other files show buttons to open or save them). Right-click an attachment for **View**, **Open with app** and **Remove**.
 
 ## Priority
 

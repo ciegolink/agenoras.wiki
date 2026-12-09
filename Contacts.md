@@ -1,9 +1,12 @@
-The contacts view lists all address books from your CardDAV accounts and local address books. The **Filter …** field above the list narrows it by name, company, email or phone.
+The contacts view lists all address books from your CardDAV accounts and local address books. The **Filter …** field above the list narrows it by name, company, email, phone or address.
 
 - **New contact**: first and last name, company, job title, emails and phone numbers (one per line), birthday, note and address book.
 - **Photo**: drop an image onto the photo area or click it. It is cropped to a square automatically. Contact photos are also shown next to emails from that person.
 - **Write email** starts a new email to the contact. **Recent emails** shows your latest correspondence.
-- To create a contact from an email, click the sender's name and choose **Add as contact**.
+- **Copy a field**: move the mouse over an email address, phone number, address, birthday or note and click the copy button in its corner.
+- **Addresses** from your address book (e.g. synced from your phone or server) are shown with their kind (work, home). The map button opens the address in OpenStreetMap – in your browser or the browser column, as set under **Open links**. Addresses can't be edited in Agenoras yet; they stay unchanged when you edit the contact.
+- **Move to another address book**: open the contact, click **Edit** and choose a different **Address book**. Agenoras creates the contact there with all its details and removes it from the old one, also between a server and a local address book.
+- To create a contact from an email, click the sender's name and choose **Add as contact**; while writing, right-click a recipient.
 
 ## Selecting several contacts
 

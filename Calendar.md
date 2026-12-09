@@ -1,4 +1,4 @@
-The calendar shows a week view with a month overview. Use **Today**, **Previous week** and **Next week** to move around. Tick or untick calendars in the sidebar to show or hide them.
+The calendar shows a week view with a month overview. Use **Today**, **Previous week** and **Next week** to move around. Tick or untick calendars in the sidebar to show or hide them. In the month overview at the bottom of the sidebar, a dot under a day means there is an appointment that day; click a day to jump to its week. The red line in the week view marks the current time.
 
 ## Creating and changing events
 
